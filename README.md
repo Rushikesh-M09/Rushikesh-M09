@@ -21,4 +21,4 @@ Fun interest in <strong>Game Development</strong> with expertise in Love 2D and 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/tanmay_mahajan_9) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rushikesh-mahajan-244a40399) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rushi.r.mahajan09@gmail.com) 
 
 
-# [![](https://komarev.com/ghpvc/?username=Rushikesh-M09&icon=0&color=4)](https://visitcount.itsvg.in)
+<!--  [![](https://komarev.com/ghpvc/?username=Rushikesh-M09&icon=0&color=4)](https://visitcount.itsvg.in) -->
