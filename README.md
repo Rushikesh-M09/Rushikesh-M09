@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Rushikesh%Mahajan&fontSize=75&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Computer%20Vision%20%7C%20Machine%20Learning%20%7C%20DSA%20%7C%20Python&descAlignY=55&descSize=24" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Rushikesh%20Mahajan&fontSize=75&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Computer%20Vision%20%7C%20Machine%20Learning%20%7C%20DSA%20%7C%20Python&descAlignY=55&descSize=24" width="100%" />
 
 # 💫 About Me:
 🖐️ I'm a CSE graduate with a focus on computer vision & machine learning. I like working close to the pixel level — building systems that can see, track, and make sense of the world through a camera feed in real time.<br>
@@ -11,9 +11,9 @@
 <strong>Frameworks</strong> : TensorFlow and Keras <br>
 <strong>Tools</strong> : Git, GitHub, MS Office, Hugging Face Transformers <br>
 
-#### Additionally 
-
-Fun interest in <strong>Game Development</strong> with expertise in Love 2D and PyGame.
+#### Additionally fun interest in <br>
+### <strong>Game Development</strong> <br>
+with expertise in Lua, Love 2D and PyGame.
 
 😎 I'm looking for opportunities as a Computer Vision or Machine Learning Engineer, where I can keep building things that turn raw visual data into something useful.
 
